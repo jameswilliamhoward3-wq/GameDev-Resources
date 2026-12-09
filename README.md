@@ -68,6 +68,7 @@ Assets
 * :triangular_flag_on_post: [Kenney Assets](http://kenney.nl/assets) - Royalty free assets 
 * :free: [OpenClipart](https://openclipart.org/) -  Collection of free cliparts.
 * :heavy_dollar_sign: [Oryx Design Lab](http://oryxdesignlab.com/) - Cheap high quality royalty free sprites
+* :triangular_flag_on_post: [Pixel Borough](https://pixel-borough.itch.io/) - Connected 16x16 cozy coastal RPG pixel-art tilesets, animated 16x24 villagers, 9-slice UI, and Godot 4 / Unity 6 starter code, with a free Corner Lot Starter pack and browser demo.
 * :free: [SpriteLib](http://www.widgetworx.com/spritelib/) - a collection of static and animated graphic objects (also commonly known as sprites). 
 * :triangular_flag_on_post: [Time Fantasy](http://finalbossblues.com/timefantasy/) - Lovely SNES-Looking RPG Assets
 
